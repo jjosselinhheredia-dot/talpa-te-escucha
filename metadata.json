@@ -1,0 +1,8 @@
+{
+  "name": "  Talpa te escucha4",
+  "description": "An application for the citizens of Talpa de Allende to report public service issues, check schedules, and interact with AI-powered municipal services. Report potholes, broken lights, and more, with geolocation and photo evidence. Get information and even visualize public space improvements with the power of Gemini.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
